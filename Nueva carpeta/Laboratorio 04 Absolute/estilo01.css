@@ -1,0 +1,23 @@
+/* NOTA: Estos selectores (div.clase) son válidos, 
+   pero solo seleccionan <div> con la clase específica. */
+
+div.verde {
+    background-color: green;
+    height: 100px;
+    width: 100px;
+}
+
+div.azul {
+    background-color: blue;
+    height: 50px;
+    width: 100px;
+    position: absolute;
+    top: 0px;
+}
+
+div.container {
+    width: 500px;
+    height: 500px;
+    background-color: yellow;
+    position: absolute;
+}

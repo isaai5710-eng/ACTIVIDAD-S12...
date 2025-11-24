@@ -1,0 +1,20 @@
+.flex-container {
+    display: flex;
+    flex-wrap: wrap; /* Permite que los elementos salten de línea si no hay espacio */
+    background-color: DodgerBlue;
+    /* CLAVE: Distribuye el espacio sobrante alrededor de los elementos en el eje principal (horizontal) */
+    justify-content: space-around; 
+    /* Opcional: Dale una altura al contenedor para que el azul sea visible aunque no haya mucho contenido */
+    height: 200px; /* Puedes ajustar este valor */ 
+    align-items: center; /* Opcional: Centra los items verticalmente si el contenedor tiene altura */
+}
+
+.flex-container > div {
+    background-color: #f1f1f1;
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    text-align: center;
+    line-height: 75px; /* Ajusta la altura de línea para centrar el texto verticalmente */
+    font-size: 30px;
+}

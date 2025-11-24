@@ -1,0 +1,27 @@
+/* Selector: .verde (Selecciona CUALQUIER elemento con class="verde") */
+.verde {
+    background-color: green;
+    height: 150px;
+    width: 150px;
+}
+
+/* Selector: .rojo (Selecciona CUALQUIER elemento con class="rojo") */
+.rojo {
+    background-color: red;
+    height: 150px;
+    width: 150px;
+    position: relative;
+    top: 30px;
+}
+
+/* Selector: .blue (Selecciona CUALQUIER elemento con class="blue") */
+.blue {
+    background-color: blue;
+    height: 150px;
+    width: 150px;
+}
+
+/* Selector: div (Esto está bien, aplica position: relative a TODOS los <div>) */
+div {
+    position: relative;
+}

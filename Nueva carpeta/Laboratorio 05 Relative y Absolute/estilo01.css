@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header nav { /* Esto genera el bloque VERDE superior */
+    background-color: green;
+    height: 60px;
+    width: 100%;
+}
+
+div.azul { /* Bloque AZUL (posicionado a la mitad de la página) */
+    background-color: blue;
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    left: 50%; /* 50% de la izquierda del contenedor */
+}
+
+div.orange { /* Bloque NARANJA (posicionado en la esquina superior izquierda) */
+    background-color: orange;
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    /* top: 50px; mueve 50px hacia abajo */
+    top: 50px; 
+    /* left: 50px; mueve 50px hacia la derecha */
+    left: 50px; /* <--- Agregamos una posición horizontal para que se separe de la pared */
+}
+
+div.container { /* Contenedor AMARILLO */
+    width: 100%;
+    /* CORRECCIÓN: Aumenta la altura para que el amarillo se vea grande */
+    height: 500px; /* <--- CAMBIA ESTO */
+    background-color: yellow;
+    position: relative;
+}

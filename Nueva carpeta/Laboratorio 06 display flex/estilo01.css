@@ -1,0 +1,11 @@
+.flex-container { /* Estilos para el contenedor AZUL */
+    display: flex;
+    background-color: DodgerBlue;
+}
+
+.flex-container > div { /* Estilos para las cajas internas BLANCAS (1, 2, 3) */
+    background-color: #f1f1f1;
+    margin: 10px;
+    padding: 20px;
+    font-size: 30px;
+}
